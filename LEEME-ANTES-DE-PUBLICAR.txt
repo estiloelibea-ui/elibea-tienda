@@ -1,0 +1,29 @@
+ELIBEA — SITIO WEB PARA NETLIFY
+
+El sitio está listo para publicar y contiene el logo y las fotografías de productos que compartiste.
+
+PUBLICAR GRATIS EN NETLIFY
+1. Descomprimí el archivo ZIP en tu computadora.
+2. Entrá a https://app.netlify.com/drop
+3. Iniciá sesión o creá una cuenta gratuita.
+4. Arrastrá la carpeta completa llamada ELIBEA-para-Netlify (la que contiene index.html y la carpeta assets) a la zona de carga.
+5. Esperá a que Netlify termine. Te dará un enlace terminado en netlify.app para compartir.
+
+WHATSAPP
+Los botones quedaron conectados al número que estaba configurado en el material anterior: +54 9 3825 526655. Si ese número no es correcto, reemplazá en index.html todas las apariciones de 5493825526655 por tu número con código de país, sin +, espacios ni guiones.
+
+CATÁLOGO
+No se agregaron precios porque no fueron indicados. Los botones permiten consultar precio y disponibilidad. Los nombres y descripciones son orientativos; podés editarlos directamente en index.html.
+
+
+ACTUALIZACION PARA VISTA PREVIA AL COMPARTIR:
+Este sitio incluye metadatos Open Graph y una imagen 1200x630 para que WhatsApp y redes puedan mostrar el logo de ELIBEA al pegar el enlace. Para aplicar el cambio, vuelve a publicar esta carpeta completa en el mismo sitio de Netlify.
+
+
+ACTUALIZACION DE FOTOS - DICIEMBRE 2026
+Se incorporaron las 10 fotos nuevas enviadas por la dueña de ELIBEA, organizadas en 4 publicaciones: bolso matelaseado azul con neceser, bolso de huellitas, neceser floral y set de neceseres marrones. Cada publicacion tiene su boton de consulta por WhatsApp.
+
+
+ACTUALIZACION DE FOTOS - BOLSO + KIT MATERO
+Se agregó una publicación llamada BOLSO + KIT MATERO en la categoría Accesorios materos, con las dos fotos nuevas y botón de consulta por WhatsApp.
+Para actualizar el sitio existente, volvé a publicar esta carpeta completa en el mismo sitio de Netlify.
